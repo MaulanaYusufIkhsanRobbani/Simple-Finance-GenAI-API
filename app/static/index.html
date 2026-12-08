@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f6f2">
+    <meta name="description" content="A personal finance portfolio and AI-powered financial education assistant.">
+    <title>Simple Finance — Make money feel simpler</title>
+    <link rel="stylesheet" href="/static/styles.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="/" aria-label="Simple Finance home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32"><path d="M5 22.5 12.2 15l4.8 4.5L27 8.5M19.5 8.5H27V16"/></svg>
+        </span>
+        <span>simple<span class="brand-light">finance</span></span>
+      </a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#approach">My approach</a>
+        <a href="#assistant">AI assistant</a>
+      </nav>
+      <a class="top-cta" href="#assistant">Let’s talk <span aria-hidden="true">↗</span></a>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="status-dot"></span> PERSONAL FINANCE, MADE HUMAN</div>
+          <h1>Make money<br>feel <em>simpler.</em></h1>
+          <p class="hero-description">A thoughtful space to get clear on your finances, build better habits, and make your next move with confidence.</p>
+          <div class="hero-actions">
+            <a class="button button-dark" href="#assistant">Ask your money question <span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="#approach">Explore my approach <span aria-hidden="true">↓</span></a>
+          </div>
+          <div class="hero-footnote"><span class="avatar-stack" aria-hidden="true"><i></i><i></i><i></i></span><span>Clear answers. No judgment. Just a place to start.</span></div>
+        </div>
+        <div class="hero-art" aria-label="Illustration of growing financial progress">
+          <div class="art-orbit orbit-one"></div>
+          <div class="art-orbit orbit-two"></div>
+          <div class="art-sun"></div>
+          <div class="art-card">
+            <div class="art-card-top"><span>YOUR FINANCIAL NORTH STAR</span><span class="art-menu">•••</span></div>
+            <div class="art-growth"><span>Small steps</span><strong>add up.</strong></div>
+            <svg class="growth-chart" viewBox="0 0 420 150" preserveAspectRatio="none" role="img" aria-label="An upward-trending line chart">
+              <defs><linearGradient id="chartFill" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#b9ce82" stop-opacity=".36"/><stop offset="1" stop-color="#b9ce82" stop-opacity="0"/></linearGradient></defs>
+              <path class="chart-area" d="M0 128 C45 119 48 102 83 108 S133 121 164 91 214 98 244 73 281 83 312 51 358 59 386 27 406 29 420 9V150H0Z"/>
+              <path class="chart-line" d="M0 128 C45 119 48 102 83 108 S133 121 164 91 214 98 244 73 281 83 312 51 358 59 386 27 406 29 420 9"/>
+              <circle cx="386" cy="27" r="5"/>
+            </svg>
+            <div class="chart-labels"><span>START WHERE YOU ARE</span><span>GROW AT YOUR PACE</span></div>
+          </div>
+          <div class="art-sticker"><span>progress<br>over<br>perfect</span><svg viewBox="0 0 56 56" aria-hidden="true"><path d="M28 3v50M3 28h50M10 10l36 36m0-36L10 46"/></svg></div>
+          <div class="art-caption">A little clarity changes everything.</div>
+        </div>
+      </section>
+
+      <section class="trust-strip" aria-label="Our values">
+        <span>BUILT FOR REAL LIFE</span><i></i><span>PLAIN ENGLISH, ALWAYS</span><i></i><span>YOUR PACE, YOUR PLAN</span><i></i><span>NO SHAME, EVER</span>
+      </section>
+
+      <section class="approach" id="approach">
+        <div class="section-kicker">A MORE GROUNDED WAY FORWARD</div>
+        <div class="approach-grid">
+          <h2>Money is personal.<br><em>Your plan should be too.</em></h2>
+          <p>There’s no one-size-fits-all playbook. Start with what matters to you, understand your options, and take one useful step at a time.</p>
+        </div>
+        <div class="principles">
+          <article><span class="principle-number">01 / CLARITY</span><h3>Get the full picture.</h3><p>Make sense of your income, spending, and goals without the jargon.</p></article>
+          <article><span class="principle-number">02 / MOMENTUM</span><h3>Build small habits.</h3><p>Turn good intentions into realistic routines you can actually keep.</p></article>
+          <article><span class="principle-number">03 / CONFIDENCE</span><h3>Choose your next step.</h3><p>Explore your options and move forward at a pace that feels right.</p></article>
+        </div>
+      </section>
+
+      <section class="assistant-section" id="assistant">
+        <div class="assistant-intro">
+          <div class="section-kicker light-kicker">A FINANCE CONVERSATION, ON YOUR TERMS</div>
+          <h2>Big question?<br><em>Start right here.</em></h2>
+          <p>Ask about budgeting, saving, paying down debt, or making sense of the basics. You’ll get a thoughtful place to begin — not a lecture.</p>
+          <div class="privacy-note"><span class="lock-icon" aria-hidden="true">◇</span><span>Your conversation is sent securely to the AI provider. Please don’t include account numbers or other sensitive details.</span></div>
+        </div>
+        <div class="chat-panel">
+          <div class="chat-heading">
+            <div class="assistant-avatar" aria-hidden="true">s.</div>
+            <div><strong>Your finance sidekick</strong><span><i class="status-dot"></i> Here to help you think it through</span></div>
+            <span class="chat-menu" aria-hidden="true">•••</span>
+          </div>
+          <div class="chat-messages" id="chat-messages" aria-live="polite" aria-label="Conversation">
+            <div class="message assistant-message"><div class="message-avatar">s.</div><div class="message-content"><p>Hey there! 👋 What’s on your mind? We can untangle a money question together — one step at a time.</p><span class="message-time">JUST NOW</span></div></div>
+          </div>
+          <div class="suggestions" id="suggestions">
+            <button type="button" data-prompt="Help me make a simple monthly budget.">Make a simple budget</button>
+            <button type="button" data-prompt="How do I start building an emergency fund?">Start an emergency fund</button>
+            <button type="button" data-prompt="What should I consider when paying down debt?">Think about my debt</button>
+          </div>
+          <form class="chat-form" id="chat-form">
+            <label class="sr-only" for="chat-input">Your finance question</label>
+            <textarea id="chat-input" rows="1" maxlength="4000" placeholder="Ask anything about your finances..." required></textarea>
+            <button class="send-button" id="send-button" type="submit" aria-label="Send message">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 11.5 19 5l-5.8 14-2.1-5.5-6.6-2Z"/><path d="m11.1 13.5 4-4"/></svg>
+            </button>
+          </form>
+          <div class="chat-disclaimer">For educational purposes only — not financial, tax, or legal advice.</div>
+        </div>
+      </section>
+    </main>
+
+    <footer><a class="brand footer-brand" href="/"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M5 22.5 12.2 15l4.8 4.5L27 8.5M19.5 8.5H27V16"/></svg></span><span>simple<span class="brand-light">finance</span></span></a><span>Make your next move a little clearer.</span><span>© 2026 Simple Finance</span></footer>
+    <script src="/static/app.js" defer></script>
+  </body>
+</html>
